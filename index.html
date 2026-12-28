@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#171217"><title>知年入妄 · 视觉小说</title>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#171217"><title>知年入妄 · 增补版</title>
 <link rel="preload" href="cover.webp" as="image">
 <style>
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent;touch-action:manipulation}body{margin:0;background:#151116;color:#fff5eb;font:16px "Songti SC",STSong,"Noto Serif CJK SC",SimSun,serif;user-select:none}button{background:none;color:inherit;border:0;font:inherit;cursor:pointer;letter-spacing:.12em;padding:10px;transition:color .2s,background .2s}button:focus-visible{outline:1px solid #eeceb0}button:hover{color:#eab895}button:disabled{opacity:.35}button svg{vertical-align:-4px;margin-right:8px;width:19px;height:19px;fill:none;stroke:currentColor;stroke-width:1.45;stroke-linejoin:round;stroke-linecap:round}
@@ -29,18 +29,20 @@ button:focus:not(:focus-visible),input:focus:not(:focus-visible){outline:none}
 @media(max-width:359px){footer{font-size:12px}#seek{width:10%}}
 @media(orientation:landscape) and (max-height:500px){article{width:86%;padding-bottom:env(safe-area-inset-bottom)}header{padding-inline:max(3vw,env(safe-area-inset-left)) max(3vw,env(safe-area-inset-right))}p{font-size:15px;line-height:1.45;min-height:2.9em}footer button{padding:5px 0}}
 #read.clean #art{height:100%;top:0;-webkit-mask-image:none;mask-image:none}
+small{font:13px Georgia;color:#edb9a2;letter-spacing:0;margin-left:3px}#filter{font-size:13px;border-bottom:1px solid #986857;color:#edc8ad}#list.gallery button{position:relative}#list .fresh:after{content:"新增";font:11px sans-serif;letter-spacing:1px;color:#ffe2d6;background:#512f3bda;position:absolute;left:4px;bottom:4px;padding:3px 6px;border-radius:2px}
+@media(max-width:520px){.bar h2{font-size:16px;letter-spacing:.04em}.bar button{padding:8px 5px}#list.gallery{height:calc(100% - 70px)}}
 </style>
 <main id="home"><div class="brand">
 <svg class="orn" viewBox="0 0 260 28" stroke="currentColor" fill="none"><path d="M0 14H100m60 0h100M105 14l25-7 25 7-25 7zM130 1l13 13-13 13-13-13Z"/><path d="M130 5l3 9-3 9-3-9Z" fill="currentColor"/></svg>
 <h1>知年入妄</h1><div class="en">ZHI NIAN · RU WANG</div>
 <button class="primary" id="start">开始阅读</button>
-<div class="sub"><button onclick="menu(false)"><svg viewBox="0 0 24 24"><path d="M12 6Q7 3 2 5v14q5-2 10 1 5-3 10-1V5q-5-2-10 1v14"/></svg>章节目录</button><i></i><button onclick="menu(true)"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="9" cy="9" r="1.5"/><path d="m4 18 5-5 3 3 4-5 5 6"/></svg>画面回廊</button></div></div></main>
+<div class="sub"><button onclick="menu(false)"><svg viewBox="0 0 24 24"><path d="M12 6Q7 3 2 5v14q5-2 10 1 5-3 10-1V5q-5-2-10 1v14"/></svg>章节目录</button><i></i><button onclick="menu(true)"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="9" cy="9" r="1.5"/><path d="m4 18 5-5 3 3 4-5 5 6"/></svg>画面回廊<small>＋99</small></button></div></div></main>
 <section hidden id="read">
 <img id="fog" decoding="async" alt=""><img id="art" alt="剧情画面">
 <header><button onclick="backHome()">‹　封面</button><div><button onclick="menu(false)">目录</button><button onclick="menu(true)">回廊</button><button onclick="clean()">隐藏文字</button></div></header>
 <article><div class="chapter" id="chapter"></div><p id="words" aria-live="polite"></p>
 <footer><button id="prev">‹ 上一页</button><button id="auto">自动</button><input type="range" id="seek" min="0" aria-label="阅读进度"><span id="count"></span><button id="next">下一页 ›</button></footer></article></section>
-<dialog id="panel"><div class="bar"><h2 id="heading"></h2><button onclick="panel.close()" aria-label="关闭">✕</button></div><div id="list"></div></dialog>
+<dialog id="panel"><div class="bar"><h2 id="heading"></h2><button id="filter" hidden>只看新增</button><button onclick="panel.close()" aria-label="关闭">✕</button></div><div id="list"></div></dialog>
 <div hidden id="view"><button id="close" onclick="exitView()">✕</button><img id="full" alt="画面回廊"><nav><button onclick="show(pic-1)">‹ 上一张</button><span id="num"></span><button onclick="jump()">读此处</button><button onclick="show(pic+1)">下一张 ›</button></nav></div>
-<script src="story.js"></script>
-<script src="app.js"></script></html>
+<script src="story.js?v=252"></script>
+<script src="app.js?v=252"></script></html>
